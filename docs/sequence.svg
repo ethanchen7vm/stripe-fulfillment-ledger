@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 172" width="1200" height="172" font-family="Arial,Helvetica,sans-serif" role="img">
+<title>Payment · 2 event IDs → Ledger · + 100 once → One export · 99 left</title>
+<rect width="1200" height="172" rx="18" fill="#09172c"/>
+<path d="M52 47H1140" fill="none" stroke="#45576d" stroke-dasharray="2 7" stroke-width="2"/><g transform="translate(42 47)">
+<circle r="10" cx="9" fill="#09172c" stroke="#ff965f" stroke-width="3"/><circle cx="9" r="4" fill="#ff965f"/>
+<rect x="33" y="-18" width="127" height="35" fill="#09172c"/>
+<text x="38" y="7" fill="#ff965f" font-size="21" letter-spacing="1.4" font-weight="bold">PAYMENT</text>
+<text y="76" fill="#f6f9ff" font-size="38" font-weight="bold" letter-spacing="-1">2 event IDs</text>
+</g><path d="M372 36l11 11-11 11" stroke="#ff965f" fill="none" stroke-width="3"/><g transform="translate(442 47)">
+<circle r="10" cx="9" fill="#09172c" stroke="#ff965f" stroke-width="3"/><circle cx="9" r="4" fill="#ff965f"/>
+<rect x="33" y="-18" width="111" height="35" fill="#09172c"/>
+<text x="38" y="7" fill="#ff965f" font-size="21" letter-spacing="1.4" font-weight="bold">LEDGER</text>
+<text y="76" fill="#f6f9ff" font-size="38" font-weight="bold" letter-spacing="-1">+ 100 once</text>
+</g><path d="M772 36l11 11-11 11" stroke="#ff965f" fill="none" stroke-width="3"/><g transform="translate(842 47)">
+<circle r="10" cx="9" fill="#09172c" stroke="#ff965f" stroke-width="3"/><circle cx="9" r="4" fill="#ff965f"/>
+<rect x="33" y="-18" width="175" height="35" fill="#09172c"/>
+<text x="38" y="7" fill="#ff965f" font-size="21" letter-spacing="1.4" font-weight="bold">ONE EXPORT</text>
+<text y="76" fill="#f6f9ff" font-size="38" font-weight="bold" letter-spacing="-1">99 left</text>
+</g></svg>

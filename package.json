@@ -10,7 +10,9 @@
   "scripts": {
     "build": "node build.mjs",
     "start": "node serve.mjs",
-    "test": "node --test service.test.mjs && node test.mjs"
+    "test": "node --test service.test.mjs && node test.mjs",
+    "postbuild": "node media.mjs",
+    "capture": "node test.mjs --capture && node media.mjs"
   },
   "devDependencies": {
     "playwright-core": "1.66.1"

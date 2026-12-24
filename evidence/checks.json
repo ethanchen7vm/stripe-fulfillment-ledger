@@ -8,17 +8,22 @@
     "Browser simulation · failure grants nothing",
     "Browser simulation · second ID still gives one credit grant",
     "Browser simulation · retry after spend keeps balance",
+    "Browser simulation · a grant and a single debit explain the balance",
     "Browser simulation · other account remains empty",
     "Local service · no page overflow at 320, 360, 390, 430, 768, 1024, 1440 CSS px",
     "Local service · failure grants nothing",
     "Local service · second ID still gives one credit grant",
     "Local service · retry after spend keeps balance",
+    "Local service · a grant and a single debit explain the balance",
     "Local service · other account remains empty"
   ],
   "captures": [
     "overview",
+    "order",
     "before",
+    "grant",
     "after",
+    "spent",
     "mobile"
   ]
 }

@@ -128,12 +128,14 @@ try {
     }
     await click('#new')
     await $('#retry:enabled').waitFor()
+    await image('order')
     await click('#fault')
     await wait('#note', 'rolled back')
     test((await txt('.number')) === '0', tag + ' · failure grants nothing')
     await image('before')
     await click('#retry')
     await wait('.number', '100')
+    await image('grant')
     await click('#retry')
     await wait('#note', 'Already fulfilled')
     await click('#resend')
@@ -149,13 +151,29 @@ try {
     await click('#retry')
     await wait('#note', 'Already fulfilled')
     test((await txt('.number')) === '99', tag + ' · retry after spend keeps balance')
+    await image('spent')
     await mobile()
+    test(
+      (await $('.grid > .stack:last-child .entry').count()) === 2,
+      tag + ' · a grant and a single debit explain the balance',
+    )
     await click('#other')
     await wait('.number', '0')
     test((await txt('.number')) === '0', tag + ' · other account remains empty')
 
     await fit()
   }
+
+  const expectedLocale = (await $('html').getAttribute('lang')) === 'ar' ? 'ar/' : ''
+  assert.equal(
+    await $('[data-study]').getAttribute('href'),
+    'https://ethanchen7vm.github.io/ethanchen7vm/' + expectedLocale + name + '/',
+  )
+  assert.equal(
+    await $('[data-repo]').getAttribute('href'),
+    'https://github.com/ethanchen7vm/' + name,
+  )
+  await fit()
 
   assert.deepEqual([...problems], [])
   const report = {
