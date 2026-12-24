@@ -497,3 +497,18 @@ header {
     font-size: 38px;
   }
 }
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.4rem;
+}
+footer span {
+  margin-inline-end: auto;
+}
+footer a {
+  padding-block: 9px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
