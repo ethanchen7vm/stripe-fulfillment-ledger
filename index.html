@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Export Desk · Stripe fulfillment ledger · VerisMetric</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body data-page="3">
+    <header>
+      <a class="brand" href="https://github.com/ethanchen7vm"><b>V</b> VerisMetric</a
+      ><a href="https://github.com/ethanchen7vm/stripe-fulfillment-ledger"
+        >Source &amp; tests ↗</a
+      >
+    </header>
+    <main>
+      <div class="intro compact">
+        <div>
+          <small>07　/　PAYMENT FULFILLMENT</small>
+          <h1>Export Desk</h1>
+        </div>
+        <span id="engine" class="tag">Sample data</span>
+      </div>
+      <p class="prompt">
+        Replay the same paid order and vary its event ID. The ledger should credit the order just
+        once.
+      </p>
+      <div id="demo"></div>
+      <div role="status" id="note"></div>
+      <div class="proof grid tight">
+        <section>
+          <small>FAILURE MODE</small>
+          <h2>Duplicate delivery</h2>
+          <p>
+            Two successful event deliveries can represent the same purchase. A browser redirect
+            may never happen.
+          </p>
+        </section>
+        <section>
+          <small>ENGINEERING FIX</small>
+          <h2>One grant per order</h2>
+          <p>
+            Sign local test events, match a pending order and write the receipt, status and ledger
+            entry in one transaction. A unique order key prevents duplicate credit.
+          </p>
+        </section>
+      </div>
+    </main>
+    <footer>
+      VerisMetric · In-house engineering demo. Use synthetic data only.
+      <a href="https://github.com/ethanchen7vm/stripe-fulfillment-ledger#verification"
+        >Reproduce the checks ↗</a
+      >
+    </footer>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
