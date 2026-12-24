@@ -1,0 +1,21 @@
+{
+  "name": "stripe-fulfillment-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deliver credits once per paid order using signed Stripe test events and an atomic SQLite ledger.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs",
+    "test": "node --test service.test.mjs && node test.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  },
+  "dependencies": {
+    "stripe": "23.4.0"
+  }
+}
