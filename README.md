@@ -107,6 +107,10 @@ The static simulation models state changes only. The local process generates its
 
 This is an independent VerisMetric example with synthetic data. Please use sample inputs.
 
+## Follow a retry through the database
+
+Two notifications can describe the same purchase even when their event IDs differ. The [Stripe webhook fulfillment guide](https://verismetric.com/guides/stripe-webhook-idempotency-ai-apps/) shows where to verify the raw request and how to make the credit grant unique per paid order in PostgreSQL.
+
 ---
 
 **Keep exploring**　[Release Room · Catch a bad copy before switching traffic](https://ethanchen7vm.github.io/ethanchen7vm/migration-cutover-lab/)　 ·　 [Relay · Retry an upload without moving focus](https://ethanchen7vm.github.io/ethanchen7vm/accessible-upload-status/)
